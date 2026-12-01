@@ -46,7 +46,7 @@ I continuously revisit requirements, fundamentals, architecture, and implementat
 - **Portfolio:** [arpintamang.com.np](https://arpintamang.com.np)
 - **Email:** [arpintamang645@gmail.com](mailto:arpintamang645@gmail.com)
 - **LinkedIn:** [Connect with me](https://np.linkedin.com/in/arpin-tamang-4607a5232)
-- **Whatsapp:** [+977-9818218690](https://wa.me/9779818218690))
+- **Whatsapp:** [+977-9818218690](https://wa.me/9779818218690)
 
 ---
 
