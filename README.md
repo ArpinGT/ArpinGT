@@ -1,53 +1,55 @@
-
-👋 Hi! I'm Arpin Tamang
+# 👋 Hi, I'm Arpin Tamang
 
 ### Designer · Full-Stack Software Developer · AI Engineer
 
-I build **intelligent software from pixels to servers** — combining **interactive UI/UX, scalable backends, 3D experiences,** and **AI-powered automation.**
+I build **intelligent digital products** — combining UI/UX design, modern web technologies, 3D experiences, and AI-powered solutions.
 
-I transform ideas into meaningful digital products through **design thinking, engineering fundamentals,** and continuous learning.
+## 🎯 What I Do
 
----
+- 🎨 **UI/UX Design:** User-centered interfaces, design systems, and prototyping.
+- 💻 **Software Development:** Modern frontend, backend, APIs, and databases.
+- 🌐 **3D Development:** Blender, Three.js, and interactive 3D experiences.
+- 🤖 **AI & Automation:** AI integration, generative AI, and Python automation.
 
-## What I Do
+## 🛠️ Tech Stack
 
-- **UI/UX & Digital Design:** User-centered interfaces, design systems, prototyping, and visual design with Figma.
-- **Web & Software Development:** Modern frontend, scalable backend, APIs, and database solutions.
-- **3D Design & Development:** 3D modeling with Blender and interactive experiences using Three.js.
-- **AI & Automation:** Exploring AI-powered applications, intelligent integrations, and automation using Python.
+**Design & 3D**
 
-## Tech Stack
+![Figma](https://skillicons.dev/icons?i=figma,blender,threejs,wordpress)
 
-- **Design & 3D:** Figma, Blender, Three.js, React Three Fiber
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, React.js, Next.js, Vue.js, Nuxt.js, Tailwind CSS
-- **Backend:** Node.js, Express.js, NestJS, PHP, Laravel, Python
-- **Databases:** MongoDB, MySQL, PostgreSQL
-- **Tools:** Git, GitHub, GitLab, VS Code, Postman, Vite
-- **AI:** Python, AI Integration, Generative AI, Automation
+**Frontend**
 
-## My Working Process
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
 
-My development process is **iterative, not linear**. Every stage can lead back to another for continuous refinement.
+**Backend & Databases**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,python,mongodb,mysql,postgres)
+
+**Tools & Platforms**
+
+![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,vite,docker)
+
+## 🔄 My Working Process
 
 **Understand → Research → Plan → Design → Develop → Test → Evaluate → Improve ↻**
 
-I continuously revisit requirements, fundamentals, architecture, and implementation to improve the final solution.
+An iterative process focused on continuous learning, refinement, and better solutions.
 
-## My Principles
+## 💡 My Principles
 
-- **Fundamentals First:** Understand the concepts before using tools and frameworks.
-- **Think Before Coding:** Understand problems and plan practical solutions.
-- **Simplicity Matters:** Prefer clean, efficient, and maintainable solutions.
-- **Design With Purpose:** Prioritize usability, accessibility, and consistency.
-- **Continuous Improvement:** Learn, experiment, evaluate, and refine.
+- **Fundamentals First** — Understand before implementing.
+- **Think Before Coding** — Plan before building.
+- **Keep It Simple** — Write clean, maintainable code.
+- **Design With Purpose** — Prioritize usability and consistency.
+- **Never Stop Learning** — Experiment, evaluate, and improve.
 
-## Let's Connect
+## 🤝 Let's Connect
 
-- **Portfolio:** [arpintamang.com.np](https://arpintamang.com.np)
-- **Email:** [arpintamang645@gmail.com](mailto:arpintamang645@gmail.com)
-- **LinkedIn:** [Connect with me](https://np.linkedin.com/in/arpin-tamang-4607a5232)
-- **Whatsapp:** [+977-9818218690](https://wa.me/9779818218690)
+[![Portfolio](https://img.shields.io/badge/Portfolio-arpintamang.com.np-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arpintamang.com.np)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arpintamang645@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://np.linkedin.com/in/arpin-tamang-4607a5232)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/9779818218690)
 
 ---
 
-*Designing thoughtfully. Engineering fundamentally. Building intelligently.*
+*Design thoughtfully. Engineer fundamentally. Build intelligently.*
