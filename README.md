@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Arpin Tamang
 
 ### Designer · Full-Stack Software Developer · AI Engineer
+[![Download CV](https://img.shields.io/badge/Download_CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arpintamang.com.np/assets/resume/CV_Arpin_Tamang.pdf)
 
 I build **intelligent digital products** — combining UI/UX design, modern web technologies, 3D experiences, and AI-powered solutions.
 
