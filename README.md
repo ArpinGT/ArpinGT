@@ -1,5 +1,5 @@
 
-# Hi! I'm Arpin Tamang
+👋 Hi! I'm Arpin Tamang
 
 ### Designer · Full-Stack Software Developer · AI Engineer
 
