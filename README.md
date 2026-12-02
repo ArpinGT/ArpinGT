@@ -15,19 +15,19 @@ I build **intelligent digital products** — combining UI/UX design, modern web 
 ## 🛠️ Tech Stack
 
 **Design & 3D**
-
+Figma,Blender,Three.js,WordPress
 ![Figma](https://skillicons.dev/icons?i=figma,blender,threejs,wordpress)
 
 **Frontend**
-
+Html,CSS,Javascript,Typescript,React.js,Next.js,Tailwind CSS
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
 
 **Backend & Databases**
-
+Node.js,Express.js,Nest.js,Php,Laravel,Python,Mongodb,MySql,PostgreSQL
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,python,mongodb,mysql,postgres)
 
 **Tools & Platforms**
-
+Git,GitHub,GitLab,Vs Code,Postman,Vite,Docker
 ![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,vite,docker)
 
 ## 🔄 My Working Process
